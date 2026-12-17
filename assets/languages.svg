@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 215" width="580" height="215" role="img" aria-label="Crownlup Most Used Languages">
+  <defs>
+    <linearGradient id="langBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f24" />
+      <stop offset="100%" stop-color="#101735" />
+    </linearGradient>
+    <linearGradient id="goldBar2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c49f48" />
+      <stop offset="100%" stop-color="#d6b565" stop-opacity="0.2" />
+    </linearGradient>
+    <clipPath id="progressClip">
+      <rect x="24" y="64" width="532" height="12" rx="6" />
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="578" height="213" rx="12" fill="url(#langBg)" stroke="#1c2754" stroke-width="1.5" />
+  <rect x="1" y="1" width="578" height="3" rx="1.5" fill="url(#goldBar2)" />
+
+  <!-- Header -->
+  <text x="24" y="34" fill="#d6b565" font-family="'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="800" letter-spacing="0.4">Most Used Languages</text>
+  <rect x="424" y="17" width="132" height="22" rx="5" fill="#151e44" stroke="#1c2754" stroke-width="1" />
+  <text x="490" y="32" text-anchor="middle" fill="#9cb0d6" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="700">BY CODE VOLUME</text>
+
+  <line x1="24" y1="48" x2="556" y2="48" stroke="#1c2754" stroke-width="1" />
+
+  <!-- Stacked Language Progress Bar (width = 532) -->
+  <!-- JS 38.1% (202.7), HTML 37.7% (200.6), Svelte 9.5% (50.5), CSS 7.7% (41.0), Python 5.5% (29.3), TS 1.3% (6.9), Other 0.2% (1.0) -->
+  <g clip-path="url(#progressClip)">
+    <rect x="24" y="64" width="202.7" height="12" fill="#d6b565" />
+    <rect x="226.7" y="64" width="200.6" height="12" fill="#bf4a3c" />
+    <rect x="427.3" y="64" width="50.5" height="12" fill="#e6ce90" />
+    <rect x="477.8" y="64" width="41.0" height="12" fill="#4f69c7" />
+    <rect x="518.8" y="64" width="29.3" height="12" fill="#2e8b57" />
+    <rect x="548.1" y="64" width="6.9" height="12" fill="#738bbd" />
+    <rect x="555.0" y="64" width="1.0" height="12" fill="#273773" />
+  </g>
+
+  <!-- 2-Column Legend Cards -->
+  <!-- Row 1 -->
+  <rect x="24" y="92" width="256" height="32" rx="6" fill="#101735" stroke="#1c2754" stroke-width="1" />
+  <circle cx="40" cy="108" r="5" fill="#d6b565" />
+  <text x="54" y="112" fill="#e4ecfa" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="600">JavaScript</text>
+  <text x="266" y="112" text-anchor="end" fill="#9cb0d6" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="700">38.1%</text>
+
+  <rect x="300" y="92" width="256" height="32" rx="6" fill="#101735" stroke="#1c2754" stroke-width="1" />
+  <circle cx="316" cy="108" r="5" fill="#bf4a3c" />
+  <text x="330" y="112" fill="#e4ecfa" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="600">HTML</text>
+  <text x="542" y="112" text-anchor="end" fill="#9cb0d6" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="700">37.7%</text>
+
+  <!-- Row 2 -->
+  <rect x="24" y="130" width="256" height="32" rx="6" fill="#101735" stroke="#1c2754" stroke-width="1" />
+  <circle cx="40" cy="146" r="5" fill="#e6ce90" />
+  <text x="54" y="150" fill="#e4ecfa" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="600">Svelte</text>
+  <text x="266" y="150" text-anchor="end" fill="#9cb0d6" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="700">9.5%</text>
+
+  <rect x="300" y="130" width="256" height="32" rx="6" fill="#101735" stroke="#1c2754" stroke-width="1" />
+  <circle cx="316" cy="146" r="5" fill="#4f69c7" />
+  <text x="330" y="150" fill="#e4ecfa" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="600">CSS</text>
+  <text x="542" y="150" text-anchor="end" fill="#9cb0d6" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="700">7.7%</text>
+
+  <!-- Row 3 -->
+  <rect x="24" y="168" width="256" height="32" rx="6" fill="#101735" stroke="#1c2754" stroke-width="1" />
+  <circle cx="40" cy="184" r="5" fill="#2e8b57" />
+  <text x="54" y="188" fill="#e4ecfa" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="600">Python</text>
+  <text x="266" y="188" text-anchor="end" fill="#9cb0d6" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="700">5.5%</text>
+
+  <rect x="300" y="168" width="256" height="32" rx="6" fill="#101735" stroke="#1c2754" stroke-width="1" />
+  <circle cx="316" cy="184" r="5" fill="#738bbd" />
+  <text x="330" y="188" fill="#e4ecfa" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="600">TypeScript</text>
+  <text x="542" y="188" text-anchor="end" fill="#9cb0d6" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="700">1.3%</text>
+</svg>

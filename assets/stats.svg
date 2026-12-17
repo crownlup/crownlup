@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 215" width="580" height="215" role="img" aria-label="Crownlup GitHub Telemetry Stats">
+  <defs>
+    <linearGradient id="statsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f24" />
+      <stop offset="100%" stop-color="#101735" />
+    </linearGradient>
+    <linearGradient id="goldBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c49f48" />
+      <stop offset="100%" stop-color="#d6b565" stop-opacity="0.2" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="578" height="213" rx="12" fill="url(#statsBg)" stroke="#1c2754" stroke-width="1.5" />
+  <rect x="1" y="1" width="578" height="3" rx="1.5" fill="url(#goldBar)" />
+
+  <!-- Header -->
+  <text x="24" y="34" fill="#d6b565" font-family="'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="800" letter-spacing="0.4">GitHub Telemetry</text>
+  <rect x="380" y="17" width="176" height="22" rx="5" fill="#151e44" stroke="#c49f48" stroke-opacity="0.35" stroke-width="1" />
+  <circle cx="394" cy="28" r="3.5" fill="#2e8b57" />
+  <text x="404" y="32" fill="#c5d2ec" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="700">PUBLIC + PRIVATE REPOS</text>
+
+  <line x1="24" y1="48" x2="556" y2="48" stroke="#1c2754" stroke-width="1" />
+
+  <!-- Metric Grid (2x2) -->
+  <!-- Box 1: Contributions -->
+  <rect x="24" y="62" width="256" height="62" rx="8" fill="#101735" stroke="#1c2754" stroke-width="1" />
+  <text x="38" y="83" fill="#9cb0d6" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="600">TOTAL CONTRIBUTIONS</text>
+  <text x="38" y="110" fill="#e4ecfa" font-family="'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="800">249</text>
+  <text x="266" y="109" text-anchor="end" fill="#d6b565" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="600">2025 - 2026</text>
+
+  <!-- Box 2: Commits -->
+  <rect x="300" y="62" width="256" height="62" rx="8" fill="#101735" stroke="#1c2754" stroke-width="1" />
+  <text x="314" y="83" fill="#9cb0d6" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="600">TOTAL COMMITS</text>
+  <text x="314" y="110" fill="#e4ecfa" font-family="'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="800">244</text>
+  <text x="542" y="109" text-anchor="end" fill="#738bbd" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="600">239 PRIV • 5 PUB</text>
+
+  <!-- Box 3: Repositories -->
+  <rect x="24" y="136" width="256" height="62" rx="8" fill="#101735" stroke="#1c2754" stroke-width="1" />
+  <text x="38" y="157" fill="#9cb0d6" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="600">ACTIVE REPOSITORIES</text>
+  <text x="38" y="184" fill="#e4ecfa" font-family="'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="800">7</text>
+  <text x="266" y="183" text-anchor="end" fill="#738bbd" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="600">4 PRIV/COLLAB • 3 PUB</text>
+
+  <!-- Box 4: Pull Requests & Profile -->
+  <rect x="300" y="136" width="256" height="62" rx="8" fill="#101735" stroke="#1c2754" stroke-width="1" />
+  <text x="314" y="157" fill="#9cb0d6" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="600">PULL REQUESTS</text>
+  <text x="314" y="184" fill="#e4ecfa" font-family="'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="800">1</text>
+  <text x="542" y="183" text-anchor="end" fill="#2e8b57" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700">● SYNCED</text>
+</svg>

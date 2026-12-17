@@ -59,8 +59,8 @@ Hi, I'm **Lyefi (`crownlup`)**, a builder based in **Indonesia** working at the 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=crownlup&show_icons=true&hide_border=false&bg_color=0a0f24&title_color=d6b565&icon_color=c49f48&text_color=c5d2ec&border_color=1c2754&include_all_commits=true" alt="Crownlup GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=crownlup&layout=compact&hide_border=false&bg_color=0a0f24&title_color=d6b565&text_color=c5d2ec&border_color=1c2754" alt="Crownlup Top Languages" />
+<img src="./assets/stats.svg" width="49%" alt="Crownlup GitHub Telemetry" />
+<img src="./assets/languages.svg" width="49%" alt="Crownlup Most Used Languages" />
 
 </div>
 
