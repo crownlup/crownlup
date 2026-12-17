@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Crownlup Footer">
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0a0f24" />
+      <stop offset="50%" stop-color="#101735" />
+      <stop offset="100%" stop-color="#0a0f24" />
+    </linearGradient>
+    <linearGradient id="footerGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c49f48" stop-opacity="0.1" />
+      <stop offset="50%" stop-color="#c49f48" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#c49f48" stop-opacity="0.1" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="70" rx="12" fill="url(#footerBg)" stroke="#1c2754" stroke-width="1.5" />
+  <rect x="40" y="1" width="1120" height="1.5" fill="url(#footerGold)" />
+
+  <text x="36" y="42" fill="#e4ecfa" font-family="'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="800" letter-spacing="1.5">CROWNLUP<tspan fill="#c49f48">.</tspan> <tspan fill="#9cb0d6" font-weight="500" letter-spacing="0.2">  •  Lyefi  •  crownlup.my.id</tspan></text>
+  <text x="1164" y="42" text-anchor="end" fill="#738bbd" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="500">Built for real-time broadcast operations &amp; spatial intelligence.</text>
+</svg>
