@@ -5,6 +5,7 @@ Building real-time esports broadcast overlays for OBS Studio and vMix ([crownlup
 ### Stack
 - **Broadcast & Backend:** Node.js, Express, Socket.IO, WebSockets, Python, FastAPI, Supabase
 - **Frontend & GIS:** JavaScript, TypeScript, SvelteKit, QGIS, OpenLayers, MapLibre GL
+- **Database:** PostgreSQL, PostGIS, SQL
 
 ### Stats & Most Used Languages
 ![Contributions](https://img.shields.io/badge/Contributions-249-c49f48?style=flat-square&labelColor=0a0f24)
